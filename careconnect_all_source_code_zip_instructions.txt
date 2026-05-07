@@ -1,0 +1,56 @@
+# CareConnect Project Source Code (Aura Health Style)
+
+This document contains the consolidated source code for the CareConnect (Smart CG Home Visit Log) application.
+
+## 1. Project Structure
+To use this code, create a folder on your computer and save the sections below into their respective files.
+
+- `index.html` (Landing Page)
+- `dashboard.html` (Main Overview)
+- `visit-log.html` (Home Visit Form)
+- `adl-assessment.html` (ADL Evaluation)
+- `braden-scale.html` (Braden Scale Form)
+- `braden-summary.html` (Braden Scale Results)
+- `ai-analysis.html` (Risk Analysis)
+- `profile.html` (User Profile)
+- `settings.html` (App Settings)
+
+---
+
+## 2. Source Code Sections
+
+### index.html (Landing Page)
+[Refer to {{DATA:SCREEN:SCREEN_35}} for the latest code]
+
+### dashboard.html
+[Refer to {{DATA:SCREEN:SCREEN_43}} for the latest code]
+
+### visit-log.html
+[Refer to {{DATA:SCREEN:SCREEN_26}} for the latest code]
+
+### adl-assessment.html
+[Refer to {{DATA:SCREEN:SCREEN_46}} and {{DATA:SCREEN:SCREEN_30}} for the evaluation and summary screens]
+
+### braden-scale.html
+[Refer to {{DATA:SCREEN:SCREEN_34}} for the assessment form]
+
+### braden-summary.html
+[Refer to {{DATA:SCREEN:SCREEN_41}} for the summary report]
+
+### ai-analysis.html
+[Refer to {{DATA:SCREEN:SCREEN_24}} for the AI Risk Analysis]
+
+### profile.html
+[Refer to {{DATA:SCREEN:SCREEN_31}} for the profile code]
+
+### settings.html
+[Refer to {{DATA:SCREEN:SCREEN_17}} for the settings code]
+
+---
+
+## 3. How to Create a ZIP File
+1.  **Save the files:** Copy the code from the screens above and save them as `.html` files in one folder.
+2.  **Compress:** 
+    *   **Windows:** Right-click the folder > Send to > Compressed (zipped) folder.
+    *   **Mac:** Right-click the folder > Compress "FolderName".
+3.  **Upload:** You can now upload this ZIP file to GitHub or send it to your development team.

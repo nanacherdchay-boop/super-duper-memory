@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smart CG Home Visit Log</title>
+<style>
+body{font-family:Arial,sans-serif;max-width:900px;margin:20px auto;padding:20px;background:#f7fafc}
+.card{background:white;border-radius:12px;padding:20px;box-shadow:0 2px 8px rgba(0,0,0,.08);margin-bottom:16px}
+input,select,textarea,button{width:100%;padding:10px;margin:8px 0;border:1px solid #ccc;border-radius:8px}
+button{background:#2b6cb0;color:white;border:none;font-weight:bold}
+table{width:100%;border-collapse:collapse}
+th,td{border:1px solid #ddd;padding:8px}
+</style>
+</head>
+<body>
+<div class="card">
+<h2>Smart CG Home Visit Log</h2>
+<p>ระบบบันทึกเยี่ยมบ้าน ใช้งานได้ทุกอุปกรณ์</p>
+<input id="cg" placeholder="ชื่อ CG">
+<input id="patient" placeholder="ชื่อผู้รับบริการ">
+<select id="status">
+<option>ปกติ</option>
+<option>เฝ้าระวัง</option>
+<option>ส่งต่อ</option>
+</select>
+<textarea id="note" placeholder="บันทึกการเยี่ยมบ้าน"></textarea>
+<button onclick="saveEntry()">บันทึกข้อมูล</button>
+</div>
+
+<div class="card">
+<h3>สรุปรายวัน</h3>
+<p id="count">จำนวนเคสวันนี้: 0</p>
+<table id="tbl">
+<thead><tr><th>วันที่</th><th>CG</th><th>ผู้รับบริการ</th><th>สถานะ</th></tr></thead>
+<tbody></tbody>
+</table>
+</div>
+
+<script>
+function load(){
+  const data = JSON.parse(localStorage.getItem('cglog') || '[]');
+  const tbody = document.querySelector('#tbl tbody');
+  tbody.innerHTML='';
+  data.forEach(r=>{
+    tbody.innerHTML += `<tr><td>${r.date}</td><td>${r.cg}</td><td>${r.patient}</td><td>${r.status}</td></tr>`;
+  });
+  document.getElementById('count').innerText = 'จำนวนเคสวันนี้: ' + data.length;
+}
+function saveEntry(){
+  const data = JSON.parse(localStorage.getItem('cglog') || '[]');
+  data.push({
+    date:new Date().toLocaleDateString('th-TH'),
+    cg:document.getElementById('cg').value,
+    patient:document.getElementById('patient').value,
+    status:document.getElementById('status').value,
+    note:document.getElementById('note').value
+  });
+  localStorage.setItem('cglog', JSON.stringify(data));
+  load();
+  alert('บันทึกเรียบร้อย');
+}
+load();
+</script>
+</body>
+</html>

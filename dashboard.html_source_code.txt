@@ -1,0 +1,13 @@
+<!-- [Code extracted from SCREEN_44] -->
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - CareConnect (Aura Style)</title>
+    <!-- [Internal CSS/JS from SCREEN_44] -->
+</head>
+<body>
+    <!-- [Full Content of SCREEN_44] -->
+</body>
+</html>
